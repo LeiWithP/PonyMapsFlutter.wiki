@@ -1,7 +1,5 @@
-# Tickets-frontend
-Proyecto Frontend para web app de tickets para GaytanStudio
+# Aspectos a tener cuenta
 
-## QuickStart
-```
-npm install
-npm run dev
+# Edición de Mapa
+
+# Atribuciones
