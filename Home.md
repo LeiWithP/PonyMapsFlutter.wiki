@@ -1,6 +1,7 @@
 Welcome to the PonyMapsFlutter wiki!
 
 [Link Text](Code Documentation)
+[[Link Text|Code Documentation]]
 
 ```
 cards	
