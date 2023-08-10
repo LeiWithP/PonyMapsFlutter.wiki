@@ -1,3 +1,5 @@
+# Main Structure
+
 ```
 cards	
 	eventosCard.dart
@@ -24,3 +26,9 @@ settings
 	testData.dart
 main.dart
 ```
+
+# Cards
+
+
+# Components
+
