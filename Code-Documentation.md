@@ -27,10 +27,6 @@ settings
 main.dart
 ```
 
-1. [Main](#Main)
-2. [[Uso|Uso]]
-3. [Settings](#Settings)
-
 # Main
 
 # Cards
