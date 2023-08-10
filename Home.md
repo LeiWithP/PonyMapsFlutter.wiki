@@ -1,9 +1,6 @@
 Welcome to the PonyMapsFlutter wiki!
 
-[Link Text](Code Documentation)
-[[Code Documentation|Code Documentation]]
-
-1. Item 1
-2. Item 2
-3. Item 3
+1. [[Getting Started|Getting Started]]
+2. [[Usage|Usage]]
+3. [[Code Documentation|Code Documentation]]
 
