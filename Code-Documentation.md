@@ -27,7 +27,7 @@ settings
 main.dart
 ```
 
-# Main
+# Main.dart
 **MyApp (Clase principal de la aplicación):**
    - Esta clase es la entrada principal de la aplicación y crea la estructura general de la aplicación.
    - Utiliza el paquete `sizer` para asegurarse de que la interfaz de usuario se ajuste de manera adecuada a diferentes tamaños de pantalla.
@@ -66,3 +66,18 @@ main.dart
 # Screens
 
 # Settings
+** testData.dart ** contiene los valores en formato Json vi la distinta información que se mostrará en las plantillas de las cartas para cada una de las ventanas. 
+Formato lista buildings:
+"id": Identificador único del edificio (cadena).
+"building": Letra o código del edificio (cadena).
+"name": Nombre del edificio (cadena).
+"areas": Lista de áreas dentro del edificio, representadas como una cadena que contiene elementos separados por saltos de línea (\n).
+"photo": Ruta de la foto asociada al edificio (cadena).
+"related": Lista de palabras clave relacionadas con el edificio (cadena).
+
+Formato lista schoolEvents:
+"title": Título del evento (cadena).
+"date": Fecha del evento (cadena).
+"location": Lugar o ubicación del evento (cadena).
+"description": Descripción del evento, que puede incluir múltiples líneas separadas por saltos de línea (\n).
+"imageUrl": Ruta de la imagen asociada al evento (cadena).
