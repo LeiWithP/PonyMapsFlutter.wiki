@@ -67,7 +67,8 @@ main.dart
 
 # Settings
 **testData.dart** contiene los valores en formato Json vi la distinta información que se mostrará en las plantillas de las cartas para cada una de las ventanas. 
-Formato lista buildings:
+
+Formato lista `buildings`:
 "id": Identificador único del edificio (cadena).
 "building": Letra o código del edificio (cadena).
 "name": Nombre del edificio (cadena).
@@ -75,7 +76,7 @@ Formato lista buildings:
 "photo": Ruta de la foto asociada al edificio (cadena).
 "related": Lista de palabras clave relacionadas con el edificio (cadena).
 
-Formato lista schoolEvents:
+Formato lista `schoolEvents`:
 "title": Título del evento (cadena).
 "date": Fecha del evento (cadena).
 "location": Lugar o ubicación del evento (cadena).
