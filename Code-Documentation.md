@@ -65,6 +65,75 @@ main.dart
 
 # Screens
 
+## ubicaciones.dart
+La clase Ubicaciones se encarga de mostrar una lista de ubicaciones en forma de tarjetas personalizadas, filtrando las ubicaciones según una consulta de búsqueda y manejando la interacción con las ubicaciones. Cada tarjeta de ubicación contiene detalles como el título, el subtítulo, las áreas y una imagen, y puede abrirse cuando se hace clic en ella mediante la función onOpenLocation.
+
+**Clase Ubicaciones**:
+La clase Ubicaciones toma dos parámetros obligatorios en su constructor: items (una lista de mapas con detalles de ubicaciones) y onOpenLocation (una función para abrir una ubicación específica).
+La clase crea un estado (_UbicacionesState) para gestionar los cambios en la interfaz de usuario.
+
+**Método build:**
+El método build se encarga de construir la interfaz de usuario de la lista de ubicaciones.
+Utiliza Provider.of<SearchQueryProvider>(context) para acceder al estado del proveedor SearchQueryProvider y obtener la consulta de búsqueda actual.
+
+**Lista de Ubicaciones:**
+Utiliza un ListView.builder para crear una lista de ubicaciones. Cada ubicación se muestra en una tarjeta personalizada (UbicacionCard).
+Itera sobre la lista widget.items y construye las tarjetas UbicacionCard correspondientes.
+
+**Filtrado de Ubicaciones por Consulta de Búsqueda:**
+Comprueba si la consulta de búsqueda no está vacía y si el título, el subtítulo, las áreas y el grupo de búsqueda relacionado no contienen la consulta de búsqueda.
+Si la consulta de búsqueda no coincide con ninguno de estos campos, se devuelve un Container vacío para ocultar la ubicación de la lista.
+
+**Manejo de Búsqueda Rápida:**
+Comprueba si la consulta de búsqueda es corta (menos de 3 caracteres) y si el título no coincide exactamente con la consulta.
+Si se cumplen estas condiciones, se devuelve un Container vacío para ocultar la ubicación.
+
+**Renderización de la Tarjeta de Ubicación:**
+Si la ubicación pasa los filtros de búsqueda, se crea una instancia de UbicacionCard con los detalles correspondientes y se devuelve.
+
+## horarios.dart
+**Definición de la Clase Horarios:**
+La clase Horarios hereda de StatefulWidget y se utiliza para mostrar horarios y opciones de selección.
+
+Tiene tres listas _list1, _list2 y _days que contienen opciones para seleccionar (edificios, aulas y días de la semana).
+
+Inicializa _selectedItem1, _selectedItem2 y _selectedDay con los primeros elementos de las listas.
+
+**Método build:**
+Construye la interfaz de usuario de la página de horarios.
+Crea un Container con opciones de selección (ListWheelScrollView) para edificios, aulas y días.
+
+Muestra una lista de tarjetas HorarioCard (aunque actualmente muestra la misma información para todas las tarjetas).
+
+Método _buildListWheelScrollView:
+Construye un ListWheelScrollView personalizado con íconos y texto.
+Cada opción en la lista es una fila con un ícono y texto, que se pueden seleccionar mediante desplazamiento.
+
+**Método initState:**
+Inicializa _selectedDay, _selectedItem1 y _selectedItem2 con los primeros elementos de las listas.
+
+**Actualizaciones de Selección:**
+Cada vez que se selecciona un elemento en las opciones de desplazamiento (ListWheelScrollView), el estado se actualiza usando setState.
+
+Construcción de la Lista de Tarjetas:
+Utiliza ListView.builder para mostrar una lista de tarjetas HorarioCard, aunque actualmente muestra la misma información para todas las tarjetas.
+
+## eventos.dart
+**Clase Eventos:**
+La clase Eventos es un widget Stateless que muestra una lista de tarjetas de eventos.
+
+Toma una lista de mapas (items) que contiene detalles de eventos como título, fecha, ubicación, descripción, etc.
+
+**Método build:**
+Construye la interfaz de usuario de la página de eventos.
+
+Utiliza un ListView.builder para crear una lista de tarjetas de eventos.
+
+Para cada elemento en items, crea una tarjeta EventosCard con los detalles correspondientes.
+
+**Tarjetas de Eventos:**
+Utiliza el constructor EventosCard para crear tarjetas de eventos con detalles de título, fecha, ubicación, descripción y una URL de imagen de demostración.
+
 # Settings
 **testData.dart** contiene los valores en formato Json vi la distinta información que se mostrará en las plantillas de las cartas para cada una de las ventanas. 
 
