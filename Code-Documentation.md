@@ -66,7 +66,7 @@ main.dart
 # Screens
 
 # Settings
-**testData.dart** contiene los valores en formato Json vi la distinta información que se mostrará en las plantillas de las cartas para cada una de las ventanas. 
+** testData.dart ** contiene los valores en formato Json vi la distinta información que se mostrará en las plantillas de las cartas para cada una de las ventanas. 
 Formato lista buildings:
 "id": Identificador único del edificio (cadena).
 "building": Letra o código del edificio (cadena).
