@@ -55,6 +55,53 @@ main.dart
 
 # Cards
 
+## ubicacionCard.dart
+1. **Definición del Widget `UbicacionCard`:**
+   - El widget `UbicacionCard` hereda de `StatefulWidget` y se utiliza para mostrar información detallada sobre una ubicación, que incluye título, subtítulo, áreas y una imagen.
+
+2. **Método `build`:**
+   - Construye la interfaz de usuario de la tarjeta expansible.
+   - La tarjeta tiene una imagen que puede expandirse y contraerse según el estado de `isExpanded`.
+   - Incluye un título y un subtítulo dentro de un `ListTile`.
+   - Utiliza un `AnimatedContainer` para animar la expansión de contenido adicional (áreas) cuando se toca la tarjeta.
+
+3. **Método `onTap` y `onLongPress`:**
+   - Cuando se toca la tarjeta, cambia el estado de `isExpanded` para expandir o contraer la imagen y el contenido adicional.
+   - Cuando se realiza un toque largo en la tarjeta, se invoca la función `onOpenLocation` proporcionada por el componente padre.
+
+4. **Contenido Adicional Expansible:**
+   - Dentro del `AnimatedContainer`, hay una sección adicional que se expande o contrae en función del estado de `isExpanded`.
+   - Contiene un `ExpansionTile` que muestra los detalles de los departamentos de la ubicación.
+
+## horarioCard.dart
+1. **Definición del Widget `HorarioCard`:**
+   - El widget `HorarioCard` hereda de `StatelessWidget` y se utiliza para mostrar información sobre un título y un horario.
+
+2. **Método `build`:**
+   - Construye la interfaz de usuario de la tarjeta de horario.
+   - Utiliza un `Card` para crear la tarjeta con un borde redondeado y una elevación para un aspecto tridimensional.
+   - Incluye un `ListTile` que muestra el título y el horario.
+
+3. **Personalización del Contenido:**
+   - El `ListTile` tiene contenido de título y subtítulo que muestran el título y el horario proporcionados.
+
+## eventosCard.dart
+1. **Definición del Widget `EventosCard`:**
+   - El widget `EventosCard` hereda de `StatefulWidget` y se utiliza para mostrar información detallada sobre un evento, incluyendo su título, fecha, ubicación, descripción e imagen.
+
+2. **Método `build`:**
+   - Construye la interfaz de usuario de la tarjeta de evento.
+   - La tarjeta tiene una imagen que puede expandirse y contraerse según el estado de `isExpanded`.
+   - Incluye un título y una fecha dentro de un `ListTile`.
+
+3. **Método `onTap`:**
+   - El widget responde a toques en la tarjeta.
+   - Cuando se toca la tarjeta, cambia el estado de `isExpanded` para expandir o contraer la imagen y la descripción.
+
+4. **Contenido Adicional Expansible:**
+   - Dentro del `AnimatedContainer`, hay una sección adicional que se expande o contrae en función del estado de `isExpanded`.
+   - Contiene la descripción del evento, que es una vista de desplazamiento única (`SingleChildScrollView`) para manejar el contenido largo.
+
 # Components
 
 ## ubicacion_selector.dart
