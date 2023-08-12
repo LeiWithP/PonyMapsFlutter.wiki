@@ -56,49 +56,49 @@ main.dart
 # Cards
 
 ## ubicacionCard.dart
-1. **Definición del Widget `UbicacionCard`:**
+**Definición del Widget `UbicacionCard`:**
    - El widget `UbicacionCard` hereda de `StatefulWidget` y se utiliza para mostrar información detallada sobre una ubicación, que incluye título, subtítulo, áreas y una imagen.
 
-2. **Método `build`:**
+**Método `build`:**
    - Construye la interfaz de usuario de la tarjeta expansible.
    - La tarjeta tiene una imagen que puede expandirse y contraerse según el estado de `isExpanded`.
    - Incluye un título y un subtítulo dentro de un `ListTile`.
    - Utiliza un `AnimatedContainer` para animar la expansión de contenido adicional (áreas) cuando se toca la tarjeta.
 
-3. **Método `onTap` y `onLongPress`:**
+**Método `onTap` y `onLongPress`:**
    - Cuando se toca la tarjeta, cambia el estado de `isExpanded` para expandir o contraer la imagen y el contenido adicional.
    - Cuando se realiza un toque largo en la tarjeta, se invoca la función `onOpenLocation` proporcionada por el componente padre.
 
-4. **Contenido Adicional Expansible:**
+**Contenido Adicional Expansible:**
    - Dentro del `AnimatedContainer`, hay una sección adicional que se expande o contrae en función del estado de `isExpanded`.
    - Contiene un `ExpansionTile` que muestra los detalles de los departamentos de la ubicación.
 
 ## horarioCard.dart
-1. **Definición del Widget `HorarioCard`:**
+**Definición del Widget `HorarioCard`:**
    - El widget `HorarioCard` hereda de `StatelessWidget` y se utiliza para mostrar información sobre un título y un horario.
 
-2. **Método `build`:**
+**Método `build`:**
    - Construye la interfaz de usuario de la tarjeta de horario.
    - Utiliza un `Card` para crear la tarjeta con un borde redondeado y una elevación para un aspecto tridimensional.
    - Incluye un `ListTile` que muestra el título y el horario.
 
-3. **Personalización del Contenido:**
+**Personalización del Contenido:**
    - El `ListTile` tiene contenido de título y subtítulo que muestran el título y el horario proporcionados.
 
 ## eventosCard.dart
-1. **Definición del Widget `EventosCard`:**
+**Definición del Widget `EventosCard`:**
    - El widget `EventosCard` hereda de `StatefulWidget` y se utiliza para mostrar información detallada sobre un evento, incluyendo su título, fecha, ubicación, descripción e imagen.
 
-2. **Método `build`:**
+**Método `build`:**
    - Construye la interfaz de usuario de la tarjeta de evento.
    - La tarjeta tiene una imagen que puede expandirse y contraerse según el estado de `isExpanded`.
    - Incluye un título y una fecha dentro de un `ListTile`.
 
-3. **Método `onTap`:**
+**Método `onTap`:**
    - El widget responde a toques en la tarjeta.
    - Cuando se toca la tarjeta, cambia el estado de `isExpanded` para expandir o contraer la imagen y la descripción.
 
-4. **Contenido Adicional Expansible:**
+**Contenido Adicional Expansible:**
    - Dentro del `AnimatedContainer`, hay una sección adicional que se expande o contrae en función del estado de `isExpanded`.
    - Contiene la descripción del evento, que es una vista de desplazamiento única (`SingleChildScrollView`) para manejar el contenido largo.
 
@@ -129,70 +129,64 @@ El propósito de este código es implementar un widget personalizado llamado `Dr
 La clase Ubicaciones se encarga de mostrar una lista de ubicaciones en forma de tarjetas personalizadas, filtrando las ubicaciones según una consulta de búsqueda y manejando la interacción con las ubicaciones. Cada tarjeta de ubicación contiene detalles como el título, el subtítulo, las áreas y una imagen, y puede abrirse cuando se hace clic en ella mediante la función onOpenLocation.
 
 **Clase Ubicaciones**:
-La clase Ubicaciones toma dos parámetros obligatorios en su constructor: items (una lista de mapas con detalles de ubicaciones) y onOpenLocation (una función para abrir una ubicación específica).
+- La clase Ubicaciones toma dos parámetros obligatorios en su constructor: items (una lista de mapas con detalles de ubicaciones) y onOpenLocation (una función para abrir una ubicación específica).
 La clase crea un estado (_UbicacionesState) para gestionar los cambios en la interfaz de usuario.
 
 **Método build:**
-El método build se encarga de construir la interfaz de usuario de la lista de ubicaciones.
+- El método build se encarga de construir la interfaz de usuario de la lista de ubicaciones.
 Utiliza Provider.of<SearchQueryProvider>(context) para acceder al estado del proveedor SearchQueryProvider y obtener la consulta de búsqueda actual.
 
 **Lista de Ubicaciones:**
-Utiliza un ListView.builder para crear una lista de ubicaciones. Cada ubicación se muestra en una tarjeta personalizada (UbicacionCard).
+- Utiliza un ListView.builder para crear una lista de ubicaciones. Cada ubicación se muestra en una tarjeta personalizada (UbicacionCard).
 Itera sobre la lista widget.items y construye las tarjetas UbicacionCard correspondientes.
 
 **Filtrado de Ubicaciones por Consulta de Búsqueda:**
-Comprueba si la consulta de búsqueda no está vacía y si el título, el subtítulo, las áreas y el grupo de búsqueda relacionado no contienen la consulta de búsqueda.
-Si la consulta de búsqueda no coincide con ninguno de estos campos, se devuelve un Container vacío para ocultar la ubicación de la lista.
+- Comprueba si la consulta de búsqueda no está vacía y si el título, el subtítulo, las áreas y el grupo de búsqueda relacionado no contienen la consulta de búsqueda.
+- Si la consulta de búsqueda no coincide con ninguno de estos campos, se devuelve un Container vacío para ocultar la ubicación de la lista.
 
 **Manejo de Búsqueda Rápida:**
-Comprueba si la consulta de búsqueda es corta (menos de 3 caracteres) y si el título no coincide exactamente con la consulta.
-Si se cumplen estas condiciones, se devuelve un Container vacío para ocultar la ubicación.
+- Comprueba si la consulta de búsqueda es corta (menos de 3 caracteres) y si el título no coincide exactamente con la consulta.
+- Si se cumplen estas condiciones, se devuelve un Container vacío para ocultar la ubicación.
 
 **Renderización de la Tarjeta de Ubicación:**
-Si la ubicación pasa los filtros de búsqueda, se crea una instancia de UbicacionCard con los detalles correspondientes y se devuelve.
+- Si la ubicación pasa los filtros de búsqueda, se crea una instancia de UbicacionCard con los detalles correspondientes y se devuelve.
 
 ## horarios.dart
 **Definición de la Clase Horarios:**
-La clase Horarios hereda de StatefulWidget y se utiliza para mostrar horarios y opciones de selección.
-
-Tiene tres listas _list1, _list2 y _days que contienen opciones para seleccionar (edificios, aulas y días de la semana).
-
-Inicializa _selectedItem1, _selectedItem2 y _selectedDay con los primeros elementos de las listas.
+- La clase Horarios hereda de StatefulWidget y se utiliza para mostrar horarios y opciones de selección.
+- Tiene tres listas _list1, _list2 y _days que contienen opciones para seleccionar (edificios, aulas y días de la semana).
+- Inicializa _selectedItem1, _selectedItem2 y _selectedDay con los primeros elementos de las listas.
 
 **Método build:**
-Construye la interfaz de usuario de la página de horarios.
-Crea un Container con opciones de selección (ListWheelScrollView) para edificios, aulas y días.
+- Construye la interfaz de usuario de la página de horarios.
+- Crea un Container con opciones de selección (ListWheelScrollView) para edificios, aulas y días.
+- Muestra una lista de tarjetas HorarioCard (aunque actualmente muestra la misma información para todas las tarjetas).
 
-Muestra una lista de tarjetas HorarioCard (aunque actualmente muestra la misma información para todas las tarjetas).
-
-Método _buildListWheelScrollView:
-Construye un ListWheelScrollView personalizado con íconos y texto.
-Cada opción en la lista es una fila con un ícono y texto, que se pueden seleccionar mediante desplazamiento.
+**Método _buildListWheelScrollView:**
+- Construye un ListWheelScrollView personalizado con íconos y texto.
+- Cada opción en la lista es una fila con un ícono y texto, que se pueden seleccionar mediante desplazamiento.
 
 **Método initState:**
-Inicializa _selectedDay, _selectedItem1 y _selectedItem2 con los primeros elementos de las listas.
+- Inicializa _selectedDay, _selectedItem1 y _selectedItem2 con los primeros elementos de las listas.
 
 **Actualizaciones de Selección:**
-Cada vez que se selecciona un elemento en las opciones de desplazamiento (ListWheelScrollView), el estado se actualiza usando setState.
+- Cada vez que se selecciona un elemento en las opciones de desplazamiento (ListWheelScrollView), el estado se actualiza usando setState.
 
-Construcción de la Lista de Tarjetas:
-Utiliza ListView.builder para mostrar una lista de tarjetas HorarioCard, aunque actualmente muestra la misma información para todas las tarjetas.
+**Construcción de la Lista de Tarjetas:**
+- Utiliza ListView.builder para mostrar una lista de tarjetas HorarioCard, aunque actualmente muestra la misma información para todas las tarjetas.
 
 ## eventos.dart
 **Clase Eventos:**
-La clase Eventos es un widget Stateless que muestra una lista de tarjetas de eventos.
-
-Toma una lista de mapas (items) que contiene detalles de eventos como título, fecha, ubicación, descripción, etc.
+- La clase Eventos es un widget Stateless que muestra una lista de tarjetas de eventos.
+- Toma una lista de mapas (items) que contiene detalles de eventos como título, fecha, ubicación, descripción, etc.
 
 **Método build:**
-Construye la interfaz de usuario de la página de eventos.
-
-Utiliza un ListView.builder para crear una lista de tarjetas de eventos.
-
-Para cada elemento en items, crea una tarjeta EventosCard con los detalles correspondientes.
+- Construye la interfaz de usuario de la página de eventos.
+- Utiliza un ListView.builder para crear una lista de tarjetas de eventos.
+- Para cada elemento en items, crea una tarjeta EventosCard con los detalles correspondientes.
 
 **Tarjetas de Eventos:**
-Utiliza el constructor EventosCard para crear tarjetas de eventos con detalles de título, fecha, ubicación, descripción y una URL de imagen de demostración.
+- Utiliza el constructor EventosCard para crear tarjetas de eventos con detalles de título, fecha, ubicación, descripción y una URL de imagen de demostración.
 
 # Settings
 **testData.dart** contiene los valores en formato Json vi la distinta información que se mostrará en las plantillas de las cartas para cada una de las ventanas. 
