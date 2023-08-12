@@ -57,6 +57,19 @@ main.dart
 
 # Components
 
+## ubicacion_selector.dart
+El propósito de este código en Dart es definir un widget llamado `UbicacionSelector` que muestra un selector de ubicaciones y botones para crear una ruta o limpiar la selección. Este widget se utiliza para permitir al usuario elegir ubicaciones de origen y destino, y luego realizar acciones como crear una ruta entre esas ubicaciones o limpiar las selecciones.
+Las principales características y funcionalidades del widget son las siguientes:
+- El widget `UbicacionSelector` toma varios callbacks y funciones como parámetros para manejar las interacciones y actualizaciones relacionadas con las ubicaciones y las acciones.
+- Dentro del widget, hay dos `DropdownUbication` 
+- Cuando se selecciona una ubicación de origen o destino, se invocan las funciones `updateOrigin` o `updateDestino`, respectivamente.
+- Se muestran botones "Limpiar" y "Crear Ruta" que ejecutan las funciones `onCleanPressed` y `onCreatePressed`, respectivamente, cuando se presionan.
+
+- En general, el widget `UbicacionSelector` crea una interfaz de usuario que permite al usuario seleccionar ubicaciones de origen y destino, y luego realizar acciones específicas (como crear una ruta) basadas en esas selecciones.
+
+## dropdownUbication.dart
+El propósito de este código es implementar un widget personalizado llamado `DropdownUbication` que muestra un menú desplegable (dropdown) para seleccionar ubicaciones. Este widget se utiliza para proporcionar una interfaz de usuario interactiva para elegir una ubicación de una lista de edificios o lugares disponibles. Cuando el usuario selecciona una ubicación en el menú desplegable, se actualiza el estado y se ejecuta una función `updateData` proporcionada por el componente padre para comunicar la selección.
+
 # Constants
 
 # Models
