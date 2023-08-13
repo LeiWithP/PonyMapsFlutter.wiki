@@ -1,5 +1,11 @@
 # Aspectos a tener cuenta
 
+Para la realización de este proyecto hemos integrado diversos servicios para ofrecer una experiencia completa a los usuarios, incluyendo funcionalidades de geolocalización. La Libreria [FlutterMap](https://docs.fleaflet.dev/) utiliza varios servicios para la ejecucion de un mapa dinamico. 
+
+Esta libreria obtiene "tiles" ( refieriendo a las pequeñas imágenes cuadradas que componen un mapa en línea), estas imágenes se cargan de manera dinámica a medida que el usuario navega por el mapa. Para cargar estos tiles se pueden utilizar diferentes servicios, esta aplicación utiliza Mapbox el cual tiene sus requisitos y costos para cargarlas. No obstante se pueden utilzar otros servicios.
+
+**Para cambiar el servicio checar la documentacion de la libreria de fluttermap, y de igual manera en el codigo en la seccion de screens, en mapa.dart** . 
+
 ## Presupuestos
 
 # Edición de Mapa
