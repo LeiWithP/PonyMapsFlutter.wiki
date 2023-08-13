@@ -8,6 +8,8 @@ Esta libreria obtiene "tiles" ( refieriendo a las pequeñas imágenes cuadradas 
 
 ## Presupuestos
 
+Para Mapbox, es necesario crear una cuenta y monitorear el que las request de los tiles no sobreepasen el limite gratuito, el servicio se encuentra en Mapbox como [Static tiles API](https://www.mapbox.com/pricing#maps)
+
 # Edición de Mapa
 
 # Atribuciones
